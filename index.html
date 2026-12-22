@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA | Dental Clinic</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="logo">NOVA<span>.</span></div>
+        <p>کلینیک تخصصی دندان‌پزشکی</p>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+
+        <section class="main-container">
+
+            <img
+                src="Untitled-1-62.jpg"
+                class="dentist-image"
+                alt="NOVA Dental Clinic"
+            >
+
+            <div class="main-content">
+
+                <span class="eyebrow">NOVA DENTAL CLINIC</span>
+
+                <h1>
+                    لبخند زیباتر،
+                    <br>
+                    زندگی زیباتر.
+                </h1>
+
+                <p class="description">
+                    ارائه خدمات تخصصی دندان‌پزشکی
+                    در محیطی آرام و حرفه‌ای.
+                </p>
+
+                <div class="button-container">
+
+                    <button class="menu-button" data-target="booking">
+                        رزرو نوبت
+                    </button>
+
+                    <button class="menu-button" data-target="doctors">
+                        اطلاعات پزشکان
+                    </button>
+
+                    <button class="menu-button" data-target="address">
+                        آدرس و تماس
+                    </button>
+
+                    <button class="menu-button" data-target="users">
+                        اطلاعات کاربران
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING -->
+
+        <section class="content-section" id="booking" hidden>
+
+            <div class="section-heading">
+                <span>APPOINTMENT</span>
+                <h2>رزرو نوبت</h2>
+                <p>برای ثبت درخواست نوبت، فرم زیر را تکمیل کنید.</p>
+            </div>
+
+            <form id="appointment-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullname">نام و نام خانوادگی</label>
+                        <input type="text" id="fullname"
+                            placeholder="نام کامل شما" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">شماره تماس</label>
+                        <input type="tel" id="phone"
+                            placeholder="09123456789"
+                            pattern="09[0-9]{9}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctor">انتخاب پزشک</label>
+                        <select id="doctor" required>
+                            <option value="">انتخاب پزشک</option>
+                            <option value="اعظم پرچکانی">اعظم پرچکانی</option>
+                            <option value="محسن باقری">محسن باقری</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">نوع خدمات</label>
+                        <select id="service" required>
+                            <option value="">انتخاب خدمات</option>
+                            <option value="زیبایی دندان">زیبایی دندان</option>
+                            <option value="معاینه دندان">معاینه دندان</option>
+                            <option value="درمان دندان">درمان دندان</option>
+                            <option value="سایر خدمات">سایر خدمات</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">تاریخ مراجعه</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">ساعت مراجعه</label>
+                        <select id="time" required>
+                            <option value="">انتخاب ساعت</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-button">
+                    ثبت و ذخیره نوبت
+                </button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- DOCTORS -->
+
+        <section class="content-section" id="doctors" hidden>
+
+            <div class="section-heading">
+                <span>OUR SPECIALISTS</span>
+                <h2>پزشکان NOVA</h2>
+                <p>با متخصصان کلینیک ما آشنا شوید.</p>
+            </div>
+
+            <div class="doctor-grid">
+
+                <div class="doctor-card">
+                    <div class="doctor-icon">AP</div>
+                    <h3>اعظم پرچکانی</h3>
+                    <p>متخصص زیبایی</p>
+                    <span>Aesthetic Specialist</span>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-icon">MB</div>
+                    <h3>محسن باقری</h3>
+                    <p>متخصص دندان</p>
+                    <span>Dental Specialist</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADDRESS -->
+
+        <section class="content-section" id="address" hidden>
+
+            <div class="section-heading">
+                <span>CONTACT & LOCATION</span>
+                <h2>آدرس و تماس</h2>
+                <p>راه‌های ارتباط با کلینیک NOVA</p>
+            </div>
+
+            <div class="contact-card">
+
+                <div class="contact-item">
+                    <span>آدرس مطب</span>
+                    <h3>تهران، محله شهر زیبا، خیابان مهر</h3>
+                </div>
+
+                <div class="contact-item">
+                    <span>شماره تماس</span>
+                    <h3 dir="ltr">09213006303</h3>
+                </div>
+
+                <a href="tel:09213006303" class="call-button">
+                    تماس با کلینیک
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- USERS / ADMIN LOGIN -->
+
+        <section class="content-section" id="users" hidden>
+
+            <!-- LOGIN PAGE -->
+
+            <div id="admin-login">
+
+                <div class="login-logo">NOVA<span>.</span></div>
+
+                <div class="section-heading">
+                    <span>SECURE ADMIN ACCESS</span>
+                    <h2>ورود به پنل مدیریت</h2>
+                    <p>برای مشاهده اطلاعات کاربران، وارد حساب مدیریت شوید.</p>
+                </div>
+
+                <form id="admin-login-form">
+
+                    <div class="login-group">
+                        <label for="admin-username">نام کاربری</label>
+                        <input
+                            type="text"
+                            id="admin-username"
+                            placeholder="نام کاربری خود را وارد کنید"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+
+                    <div class="login-group">
+                        <label for="admin-password">رمز عبور</label>
+                        <input
+                            type="password"
+                            id="admin-password"
+                            placeholder="رمز عبور خود را وارد کنید"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        ورود به پنل مدیریت
+                    </button>
+
+                    <p id="login-message" role="status"></p>
+
+                </form>
+
+                <div class="login-footer">
+                    NOVA ADMINISTRATION SYSTEM
+                </div>
+
+            </div>
+
+
+            <!-- ADMIN DASHBOARD -->
+
+            <div id="admin-dashboard" hidden>
+
+                <div class="section-heading">
+                    <span>ADMINISTRATION PANEL</span>
+                    <h2>مدیریت کاربران</h2>
+                    <p>مشاهده و مدیریت درخواست‌های رزرو نوبت</p>
+                </div>
+
+                <div class="users-summary">
+
+                    <div>
+                        <span>تعداد کل درخواست‌ها</span>
+                        <strong id="total-users">0</strong>
+                    </div>
+
+                    <div class="summary-label">NOVA ADMIN</div>
+
+                </div>
+
+                <div id="users-list"></div>
+
+                <button type="button" id="admin-logout" class="logout-button">
+                    خروج از پنل مدیریت
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">NOVA.</div>
+
+        <p>© 2026 NOVA Dental Clinic. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

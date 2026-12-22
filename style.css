@@ -1,0 +1,624 @@
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    min-height: 100vh;
+    background: #F5F5F5;
+    color: #252525;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+.header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    direction: ltr;
+}
+
+.logo span {
+    color: #999;
+}
+
+.header p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* MAIN */
+
+.main-container {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 70px 30px;
+    direction: ltr;
+}
+
+.dentist-image {
+    width: 420px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 28px;
+    object-fit: cover;
+    display: block;
+}
+
+.main-content {
+    width: 360px;
+    direction: rtl;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #999;
+}
+
+.main-content h1 {
+    font-size: 36px;
+    line-height: 1.8;
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.description {
+    color: #888;
+    font-size: 14px;
+    line-height: 2.2;
+    margin-bottom: 28px;
+}
+
+
+/* MAIN BUTTONS */
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-button {
+    width: 100%;
+    height: 56px;
+    border-radius: 14px;
+    border: 1px solid #DEDEDE;
+    background: #EBEBEB;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.menu-button:hover,
+.menu-button.active {
+    background: #292929;
+    color: white;
+    border-color: #292929;
+    transform: translateY(-2px);
+}
+
+
+/* CONTENT SECTIONS */
+
+.content-section {
+    max-width: 950px;
+    margin: 20px auto 100px;
+    padding: 55px 45px;
+    background: white;
+    border: 1px solid #EAEAEA;
+    border-radius: 25px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.025);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #999;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* BOOKING FORM */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 54px;
+    padding: 0 15px;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    background: #FAFAFA;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #777;
+    background: white;
+}
+
+.submit-button {
+    width: 100%;
+    height: 57px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 13px;
+    background: #292929;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: #555;
+}
+
+#form-message {
+    text-align: center;
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 20px;
+    color: #26834A;
+    font-weight: bold;
+}
+
+
+/* DOCTORS */
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.doctor-card {
+    padding: 35px 20px;
+    text-align: center;
+    background: #FAFAFA;
+    border: 1px solid #EAEAEA;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    border-color: #BBBBBB;
+}
+
+.doctor-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #E8E8E8;
+    color: #444;
+    font-size: 21px;
+    font-weight: bold;
+    direction: ltr;
+}
+
+.doctor-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.doctor-card p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.doctor-card span {
+    font-size: 10px;
+    color: #999;
+    direction: ltr;
+    display: block;
+}
+
+
+/* ADDRESS */
+
+.contact-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #FAFAFA;
+    border: 1px solid #EAEAEA;
+    border-radius: 20px;
+}
+
+.contact-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.contact-item span {
+    color: #999;
+    font-size: 12px;
+}
+
+.contact-item h3 {
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.call-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55px;
+    margin-top: 25px;
+    background: #292929;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.call-button:hover {
+    background: #555;
+}
+
+
+/* ADMIN LOGIN */
+
+#admin-login {
+    max-width: 430px;
+    margin: 20px auto;
+    padding: 45px 35px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 22px;
+}
+
+.login-logo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    direction: ltr;
+    margin-bottom: 35px;
+}
+
+.login-logo span {
+    color: #999;
+}
+
+#admin-login .section-heading {
+    margin-bottom: 35px;
+}
+
+.login-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.login-group label {
+    font-size: 13px;
+    color: #555;
+}
+
+.login-group input {
+    width: 100%;
+    height: 54px;
+    padding: 0 15px;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    background: #FAFAFA;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.login-group input:focus {
+    border-color: #777;
+    background: white;
+}
+
+.login-button {
+    width: 100%;
+    height: 55px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #292929;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #555;
+    transform: translateY(-2px);
+}
+
+#login-message {
+    min-height: 25px;
+    margin-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    color: #C0392B;
+}
+
+.login-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #EEEEEE;
+    text-align: center;
+    color: #AAAAAA;
+    font-size: 9px;
+    letter-spacing: 2px;
+    direction: ltr;
+}
+
+
+/* USERS MANAGEMENT */
+
+.users-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px;
+    margin-bottom: 25px;
+    background: #F5F5F5;
+    border: 1px solid #E5E5E5;
+    border-radius: 15px;
+}
+
+.users-summary div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.users-summary span {
+    font-size: 13px;
+    color: #777;
+}
+
+.users-summary strong {
+    font-size: 28px;
+    color: #292929;
+}
+
+.summary-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #999;
+    direction: ltr;
+}
+
+.user-card {
+    padding: 22px;
+    margin-bottom: 15px;
+    background: #FAFAFA;
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.user-card:hover {
+    border-color: #BBBBBB;
+}
+
+.user-card p {
+    font-size: 13px;
+    line-height: 2.4;
+    color: #555;
+}
+
+.user-card button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #292929;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.user-card button:hover {
+    background: #555;
+}
+
+.empty-users {
+    text-align: center;
+    padding: 35px 15px;
+    color: #999;
+    font-size: 13px;
+    background: #FAFAFA;
+    border-radius: 15px;
+}
+
+.logout-button {
+    width: 100%;
+    height: 50px;
+    margin-top: 25px;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    background: white;
+    color: #555;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-button:hover {
+    background: #292929;
+    color: white;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #E5E5E5;
+    color: #999;
+    font-size: 11px;
+}
+
+.footer-logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #333;
+    margin-bottom: 12px;
+    direction: ltr;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        height: 70px;
+        padding: 0 20px;
+    }
+
+    .header p {
+        font-size: 11px;
+    }
+
+    .main-container {
+        flex-direction: column;
+        gap: 35px;
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .dentist-image {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .main-content {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .main-content h1 {
+        font-size: 29px;
+    }
+
+    .content-section {
+        margin: 20px 15px 60px;
+        padding: 35px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    #admin-login {
+        padding: 35px 20px;
+    }
+
+}
+
+@media screen and (max-width: 380px) {
+
+    .header p {
+        font-size: 9px;
+    }
+
+    .main-content h1 {
+        font-size: 25px;
+    }
+
+    .summary-label {
+        font-size: 9px;
+    }
+
+}
